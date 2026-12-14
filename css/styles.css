@@ -1,0 +1,1347 @@
+
+/* =================================
+   WORKINGTECH - ESTILOS PRINCIPALES
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #17243a;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #071b35;
+    color: white;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+/* CONTENIDO PRINCIPAL */
+
+main {
+    min-height: 500px;
+    padding: 120px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #071b35, #123f70);
+    color: white;
+}
+
+main h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+main p {
+    font-size: 19px;
+    color: #d5e5f7;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 600px) {
+    main {
+        padding: 90px 6%;
+    }
+
+    main h2 {
+        font-size: 30px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
+body {
+    background-color: #071b35;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+header {
+    padding: 30px;
+}
+
+main {
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    font-size: 36px;
+}
+/* ESTILOS DEL MENÚ */
+
+header a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+header a:hover {
+    color: #38bdf8;
+}
+
+/* SECCIONES */
+
+section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+/* TÍTULOS */
+
+section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* BOTONES */
+
+a:hover {
+    transition: 0.3s;
+}
+
+/* =================================
+   SERVICIOS WORKINGTECH
+================================= */
+
+.services-section {
+    background: #f4f7fb;
+    color: #17243a;
+    padding: 90px 8%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-tag {
+    color: #0879c9;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-header h2 {
+    font-size: 38px;
+    margin: 15px 0;
+    color: #071b35;
+}
+
+.section-header p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 25px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #071b35;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 14px;
+    min-height: 95px;
+}
+
+.service-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    background: #0879c9;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.service-btn:hover {
+    background: #071b35;
+}
+
+/* ADAPTACIÓN A MÓVILES */
+
+@media (max-width: 900px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .services-section {
+        padding: 60px 6%;
+    }
+}
+/* FOTOGRAFIAS DE SERVICIOS */
+
+.service-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.service-card:hover .service-image {
+    transform: scale(1.03);
+}
+
+/* SECCION DE SERVICIOS */
+
+.services-section {
+    background: #f3f6fa;
+    padding: 90px 7%;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header span {
+    color: #2176c9;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.section-header h2 {
+    color: #071b35;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.section-header p {
+    color: #64748b;
+    font-size: 16px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1500px;
+    margin: auto;
+}
+
+.service-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px 25px 35px;
+    min-height: 340px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.service-card h3 {
+    color: #071b35;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.service-button {
+    display: inline-block;
+    background: #2176c9;
+    color: white;
+    text-decoration: none;
+    padding: 13px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.service-button:hover {
+    background: #155a9e;
+}
+
+/* ADAPTACION A MOVILES */
+
+@media (max-width: 1000px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* EFECTOS PROFESIONALES PARA LAS TARJETAS */
+
+.service-card {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+    cursor: pointer;
+}
+
+/* ELEVACION AL PASAR EL CURSOR */
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(7, 27, 53, 0.13);
+}
+
+/* ANIMACION DE ICONOS */
+
+.service-icon {
+    transition: transform 0.4s ease;
+    display: inline-block;
+}
+
+.service-card:hover .service-icon {
+    transform: scale(1.18) rotate(-5deg);
+}
+
+/* EFECTO DE BOTONES */
+
+.service-button {
+    transition: background 0.3s ease,
+                transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.service-button:hover {
+    background: #075eaa;
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(33, 118, 201, 0.3);
+}
+
+/* ACCESIBILIDAD: REDUCIR ANIMACIONES */
+
+@media (prefers-reduced-motion: reduce) {
+    .service-card,
+    .service-icon,
+    .service-button {
+        transition: none;
+    }
+}
+
+/* FOTOGRAFIAS DE SERVICIOS */
+
+.service-image {
+    width: 100%;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.service-card {
+    overflow: hidden;
+}
+
+.service-card:hover .service-image {
+    transform: scale(1.04);
+}
+
+/* CORRECCION DE TARJETAS DE SERVICIOS */
+
+.services-grid {
+    display: grid !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.service-card {
+    width: 100%;
+    min-width: 0;
+    min-height: 420px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 0 0 28px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.service-image {
+    display: block;
+    width: 100%;
+    height: 165px;
+    min-height: 165px;
+    object-fit: cover;
+    border-radius: 0;
+    margin: 0 0 20px;
+}
+
+.service-card h3 {
+    padding: 0 15px;
+    margin: 0 0 14px;
+    font-size: 20px;
+}
+
+.service-card p {
+    padding: 0 20px;
+    font-size: 14px;
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+.service-button {
+    display: inline-block;
+    background: #2379ce;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.service-button:hover {
+    background: #07569e;
+}
+
+/* ADAPTACION A MOVILES */
+
+@media (max-width: 900px) {
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+        width: 90%;
+    }
+}
+
+/* ===== FORMULARIO DE CONTACTO ===== */
+
+.contact-section {
+    padding: 80px 20px;
+    background: #071c35;
+    color: #ffffff;
+}
+
+.contact-section .section-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-section .section-tag {
+    color: #1688e8;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.contact-section .section-header h2 {
+    color: #ffffff;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.contact-section .section-header p {
+    color: #aab8ca;
+    font-size: 16px;
+}
+
+.contact-container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px;
+    background: #102943;
+    border: 1px solid #1d4264;
+    border-radius: 14px;
+}
+
+.contact-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-container .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-container label {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.contact-container input,
+.contact-container select,
+.contact-container textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 15px;
+    background: #ffffff;
+    color: #172b40;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.contact-container input:focus,
+.contact-container select:focus,
+.contact-container textarea:focus {
+    border-color: #1688e8;
+    box-shadow: 0 0 0 3px rgba(22, 136, 232, 0.18);
+}
+
+.contact-container textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.contact-button {
+    padding: 14px 22px;
+    background: #087bd1;
+    color: #ffffff;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: #0564ad;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .contact-container {
+        padding: 22px;
+    }
+
+    .contact-section .section-header h2 {
+        font-size: 28px;
+    }
+}
+/* Ocultar correctamente los elementos con atributo hidden */
+[hidden] {
+    display: none !important;
+}/* MENSAJE DE CONFIRMACIÓN DEL FORMULARIO */
+.form-success {
+    margin-top: 25px;
+    padding: 28px 20px;
+    text-align: center;
+    background: rgba(22, 136, 232, 0.10);
+    border: 1px solid rgba(22, 136, 232, 0.35);
+    border-radius: 12px;
+    animation: successAppear 0.5s ease;
+}
+
+.success-icon {
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1688e8;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.form-success h3 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.form-success p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+@keyframes successAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* BOTÓN FLOTANTE DE WHATSAPP */
+.whatsapp-float {
+    position: fixed !important;
+    width: 60px;
+    height: 60px;
+    right: 25px;
+    bottom: 25px;
+    background: #25D366;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float svg {
+    width: 32px;
+    height: 32px;
+}
+/* =====================================
+   SECCION NOSOTROS - WORKINGTECH
+===================================== */
+
+.about-section {
+    padding: 90px 8%;
+    background: #f4f7fc;
+}
+
+.about-section .section-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.about-section .section-header span {
+    color: #f47721;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-section .section-header h2 {
+    color: #0b1d43;
+    font-size: 38px;
+    margin: 12px 0;
+}
+
+.about-section .section-header p {
+    color: #52627a;
+    font-size: 17px;
+}
+
+/* QUIENES SOMOS */
+
+.about-intro {
+    max-width: 900px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.about-intro h3 {
+    color: #0b1d43;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.about-intro p {
+    color: #52627a;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* MISION Y VISION */
+
+.about-mission-vision {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+.about-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    border-top: 5px solid #f47721;
+    box-shadow: 0 8px 25px rgba(11, 29, 67, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(11, 29, 67, 0.13);
+}
+
+.about-card h3 {
+    color: #0b1d43;
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.about-card p {
+    color: #52627a;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* NUESTROS VALORES */
+
+.about-values {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.about-values > h3,
+.about-pillars > h3 {
+    color: #0b1d43;
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 18px;
+}
+
+.value-card {
+    background: #ffffff;
+    padding: 25px 15px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(11, 29, 67, 0.07);
+    border-bottom: 4px solid #f47721;
+}
+
+.value-card h4 {
+    color: #0b1d43;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.value-card p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* TRES PILARES */
+
+.about-pillars {
+    background: #0b1d43;
+    padding: 45px 30px;
+    border-radius: 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.about-pillars > h3 {
+    color: #ffffff;
+    margin-bottom: 12px;
+}
+
+.about-pillars > p {
+    color: #ff9a50;
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.pillar-card {
+    background: #142e5b;
+    padding: 28px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.pillar-card h4 {
+    color: #ff8a36;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.pillar-card p {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* ADAPTACION A TABLETS Y MOVILES */
+
+@media (max-width: 900px) {
+    .values-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 650px) {
+    .about-section {
+        padding: 60px 5%;
+    }
+
+    .about-section .section-header h2 {
+        font-size: 30px;
+    }
+
+    .about-mission-vision,
+    .pillars-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+
+    .about-pillars {
+        padding: 35px 20px;
+    }
+}
+/* CENTRAR MENU PRINCIPAL */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    flex: 1;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #38a5ff;
+}
+.hero-buttons a {
+    text-decoration: none;
+}
+
+.hero-buttons .btn-primary {
+    background-color: #087bea;
+    color: #ffffff;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: 600;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.hero-buttons .btn-primary:hover {
+    background-color: #0563bd;
+}
+.hero-buttons .btn-secondary {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 8px;
+}
+
+.hero-buttons .btn-secondary:hover {
+    color: #38a5ff;
+}
+
+/* =====================================
+   NUEVO DISEÑO - SECCIÓN NOSOTROS
+===================================== */
+
+.about-section {
+    background: linear-gradient(135deg, #071b35, #123f70) !important;
+    padding: 100px 8% !important;
+    color: #ffffff;
+}
+
+.about-section .section-header span {
+    color: #60a5fa;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.about-section .section-header h2 {
+    color: #ffffff !important;
+}
+
+.about-section .section-header p {
+    color: #cbdcf0 !important;
+}
+
+/* Tarjetas de misión y visión */
+
+.about-mission-vision {
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.about-card {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 16px;
+    padding: 35px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.about-card h3 {
+    color: #60a5fa !important;
+}
+
+.about-card p {
+    color: #e2eaf5 !important;
+    line-height: 1.8;
+}
+
+/* Valores */
+
+.about-values {
+    margin-top: 35px;
+}
+
+.value-card {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.value-card h4 {
+    color: #60a5fa !important;
+}
+
+.value-card p {
+    color: #e2eaf5 !important;
+}
+
+/* Tres pilares */
+
+.about-pillars {
+    margin-top: 65px;
+    text-align: center;
+}
+
+.about-pillars h3 {
+    color: #ffffff !important;
+}
+
+.about-pillars > p {
+    color: #cbdcf0 !important;
+}
+
+.pillars-grid {
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.pillar-card {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(96, 165, 250, 0.3);
+    border-radius: 14px;
+    padding: 30px 22px;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.pillar-card:hover {
+    transform: translateY(-6px);
+    background: rgba(37, 99, 235, 0.2) !important;
+}
+
+.pillar-card h4 {
+    color: #60a5fa !important;
+}
+
+.pillar-card p {
+    color: #e2eaf5 !important;
+    line-height: 1.7;
+}
+/* CORREGIR TITULO NUESTROS VALORES */
+.about-values > h3 {
+    color: #ffffff !important;
+}
+/* PRESENTACIÓN WORKINGTECH */
+.about-intro {
+    max-width: 1000px;
+    margin: 35px auto 45px;
+    padding: 25px 35px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+}
+
+.about-intro h3 {
+    color: #60a5fa;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.about-intro p {
+    color: #e2eaf5;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* =================================
+   WORKINGTECH - SECCION NOSOTROS
+   DISEÑO CLARO CORPORATIVO
+================================= */
+
+.about-section {
+    background: #f1f5f9 !important;
+    color: #172b4d !important;
+}
+
+/* Encabezados */
+.about-section .section-header h2,
+.about-section .about-values h3,
+.about-section .about-pillars h3 {
+    color: #102a4c !important;
+}
+
+.about-section .section-header p {
+    color: #526780 !important;
+}
+
+/* Presentación */
+.about-section .about-intro {
+    background: #ffffff !important;
+    border: 1px solid #dce5ef !important;
+    box-shadow: 0 5px 18px rgba(16, 42, 76, 0.06);
+}
+
+.about-section .about-intro h3 {
+    color: #1675d1 !important;
+}
+
+.about-section .about-intro p {
+    color: #526780 !important;
+}
+
+/* Misión y visión */
+.about-section .about-card {
+    background: #ffffff !important;
+    border: 1px solid #dce5ef !important;
+    box-shadow: 0 5px 18px rgba(16, 42, 76, 0.06);
+}
+
+.about-section .about-card h3 {
+    color: #1675d1 !important;
+}
+
+.about-section .about-card p {
+    color: #526780 !important;
+}
+
+/* Valores */
+.about-section .value-card {
+    background: #ffffff !important;
+    border: 1px solid #dce5ef !important;
+    box-shadow: 0 4px 12px rgba(16, 42, 76, 0.05);
+}
+
+.about-section .value-card h4 {
+    color: #1675d1 !important;
+}
+
+.about-section .value-card p {
+    color: #526780 !important;
+}
+
+/* Tres pilares */
+.about-section .about-pillars {
+    background: #e2ecf8 !important;
+    border: 1px solid #d2dfef !important;
+}
+
+.about-section .about-pillars h3 {
+    color: #102a4c !important;
+}
+
+.about-section .about-pillars > p {
+    color: #526780 !important;
+}
+
+.about-section .pillar-card {
+    background: #ffffff !important;
+    border: 1px solid #dce5ef !important;
+}
+
+.about-section .pillar-card h4 {
+    color: #1675d1 !important;
+}
+
+.about-section .pillar-card p {
+    color: #526780 !important;
+}
+
+/* =====================================
+   EFECTOS PREMIUM - TARJETAS WORKINGTECH
+===================================== */
+
+.about-section .about-card,
+.about-section .value-card,
+.about-section .pillar-card,
+.about-section .about-intro {
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease,
+                border-color 0.35s ease;
+}
+
+/* Elevación y sombra */
+.about-card:hover,
+.value-card:hover,
+.pillar-card:hover,
+.about-intro:hover {
+    border-color: #ff8a00 !important;
+    box-shadow: 0 16px 35px rgba(255, 138, 0, 0.18);
+    transform: translateY(-8px);
+}
+
+/* Línea naranja luminosa superior */
+.about-section .about-card::before,
+.about-section .value-card::before,
+.about-section .pillar-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(
+    90deg,
+    #ff8a00,
+    #ffb347,
+    #ff6b00
+);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.35s ease;
+}
+
+.about-section .about-card:hover::before,
+.about-section .value-card:hover::before,
+.about-section .pillar-card:hover::before {
+    transform: scaleX(1);
+}
+
+/* Movimiento suave de los títulos */
+.about-section .about-card h3,
+.about-section .value-card h4,
+.about-section .pillar-card h4 {
+    transition: color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.about-section .about-card:hover h3,
+.about-section .value-card:hover h4,
+.about-section .pillar-card:hover h4 {
+    color: #0866c2 !important;
+    transform: translateY(-2px);
+}
+
+/* Accesibilidad: respetar movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    .about-section .about-card,
+    .about-section .value-card,
+    .about-section .pillar-card,
+    .about-section .about-intro {
+        transition: none;
+    }
+}
+
+/* =====================================
+   WORKINGTECH - PORTADA PRINCIPAL HERO
+===================================== */
+
+main.hero {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 70px 8%;
+    background-image:
+        linear-gradient(
+            rgba(4, 25, 52, 0.30),
+            rgba(4, 25, 52, 0.40)
+        ),
+        url("../img/hero-workingtech.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    color: #ffffff;
+}
+
+.hero-content .subtitle {
+    display: inline-block;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 span {
+    color: #ff8a00;
+}
+
+.hero-content p {
+    color: #ffffff;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 768px) {
+    main.hero {
+        min-height: 520px;
+        padding: 60px 20px;
+        background-position: center;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+/* TARJETAS DE SERVICIOS - TAMAÑO AMPLIADO */
+.services-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1450px;
+    margin: 0 auto;
+}
+
+.service-card {
+    min-height: 500px;
+    padding-bottom: 25px;
+}
+
+.service-card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+.service-card h3 {
+    font-size: 21px;
+}
+
+.service-card p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+@media (max-width: 1000px) {
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+}
